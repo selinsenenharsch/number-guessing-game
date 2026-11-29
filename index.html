@@ -1,13 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Number Guessing Game</title>
     <link rel="stylesheet" href="./style.css">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </head>
+
 <body>
-    
+    <main>
+        <h1>Number Guessing Game</h1>
+        <p>Guess a number between 1 and 10.</p>
+
+        <p id="guesses-left">Guesses left: 3</p>
+
+        <label for="guess-input">Your guess:</label>
+        <input type="number" min="1" max="10" id="guess-input">
+        <button id="guess-btn" type="button">Guess</button>
+        <button id="reset-btn">Play Again</button>
+
+        <p id="message" aria-live="polite"></p>
+    </main>
 </body>
+
 </html>

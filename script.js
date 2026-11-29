@@ -19,3 +19,18 @@ let game = {
   }
 }
 };
+
+const guessInput = document.getElementById("guess-input");
+const guessButton = document.getElementById("guess-btn");
+const message = document.getElementById("message");
+
+guessButton.addEventListener("click", () => {
+  if (guessInput.value === "") {
+    message.textContent = "Enter a number between 1 and 10.";
+    return;
+  }
+
+  const userGuess = Number(guessInput.value);
+  const result = game.makeGuess(userGuess);
+  message.textContent = result;
+});
